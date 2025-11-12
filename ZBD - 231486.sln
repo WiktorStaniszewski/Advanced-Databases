@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "ZBD - 231486", "ZBD - 231486\ZBD - 231486.sqlproj", "{D71D77B4-E7F4-4460-852B-EFD67303F8D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D71D77B4-E7F4-4460-852B-EFD67303F8D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D71D77B4-E7F4-4460-852B-EFD67303F8D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D71D77B4-E7F4-4460-852B-EFD67303F8D1}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{D71D77B4-E7F4-4460-852B-EFD67303F8D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D71D77B4-E7F4-4460-852B-EFD67303F8D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D71D77B4-E7F4-4460-852B-EFD67303F8D1}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3ECABF5-4DF0-4421-AA04-EB7F09B94FDE}
+	EndGlobalSection
+EndGlobal
